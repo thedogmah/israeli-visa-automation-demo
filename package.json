@@ -1,0 +1,30 @@
+{
+  "name": "israeli-visa-automation-demo",
+  "version": "1.0.0",
+  "description": "Demo of automated Israeli visa form filling with stealth capabilities",
+  "main": "israeli-visa-automation-demo.js",
+  "scripts": {
+    "start": "node israeli-visa-automation-demo.js",
+    "demo": "node israeli-visa-automation-demo.js",
+    "install-browsers": "npx playwright install chromium",
+    "test": "node test-demo.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "keywords": [
+    "automation",
+    "visa",
+    "israel",
+    "playwright",
+    "web-scraping"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
