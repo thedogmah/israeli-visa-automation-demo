@@ -1,0 +1,2 @@
+SKIP_PAYMENT=true 
+MONGODB_URI=mongodb+srv://ryanpaul00:H3bK4cvzTD9ACquO@irlvisacluster.v2gwif3.mongodb.net/visa-app?retryWrites=true&w=majority&appName=IRLVisaCluster 
